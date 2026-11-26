@@ -250,5 +250,17 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "véspera da final; aponta onde o Galo pode ferir o Boca, na lousa, com nome de jogador"
+ },
+ {
+  "id": "p45-allan",
+  "quando": "2026-11-26T21:05:00.000Z",
+  "video": "p45-allan/reel.mp4",
+  "capa": "p45-allan/capa.jpg",
+  "legenda": "Brilhou no Fluminense e no Galo e sumiu no Flamengo. O Allan merece outra chance? Análise do @simonettianalises",
+  "fonte": "aLiVEaTuxl8",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "opinião contra a torcida sobre jogador polêmico (comentário 'Allan é horrível' prova o atrito), Flamengo, Galo e Corinthians no mesmo corte; feed do Felipe legível e ele não cortou"
  }
 ]
