@@ -262,5 +262,29 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "opinião contra a torcida sobre jogador polêmico (comentário 'Allan é horrível' prova o atrito), Flamengo, Galo e Corinthians no mesmo corte; feed do Felipe legível e ele não cortou"
+ },
+ {
+  "id": "p43-padrao",
+  "quando": "2026-11-27T12:05:00.000Z",
+  "video": "p43-padrao/reel.mp4",
+  "capa": "p43-padrao/capa.jpg",
+  "legenda": "O gol do Lino foi ensaiado ou improviso? Repara no Arrascaeta baixando. Análise do @simonettianalises",
+  "fonte": "QgPEQfBT_xs",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "Flamengo campeão em alta, gancho 'você tá viajando, nada é pensado' e veredito padrão x improviso (bate com comentário '20% improviso, 80% estratégia'); feed do Felipe legível e ele não cortou"
+ },
+ {
+  "id": "p44-tecnicos",
+  "quando": "2026-11-27T15:05:00.000Z",
+  "video": "p44-tecnicos/reel.mp4",
+  "capa": "p44-tecnicos/capa.jpg",
+  "legenda": "O Palmeiras manteve 1 técnico, o Flamengo trocou mais de 10 desde 2019. Qual caminho é melhor? Análise do @simonettianalises",
+  "fonte": "QgPEQfBT_xs",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "Flamengo campeão trocando técnico toda hora x Palmeiras com Abel, veredito claro e serve pra qualquer torcida; ângulo diferente do post dele de 09/11 (soluções fáceis)"
  }
 ]
