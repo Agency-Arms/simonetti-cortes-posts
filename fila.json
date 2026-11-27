@@ -299,5 +299,17 @@
   "fabrica": true,
   "nota": 7.5,
   "motivo": "Corinthians briga contra a queda (Grêmio 29/11, Remo 02/12): veredito forte sobre um volante do Corinthians que cabe no Galo, sem repetir o feed dele"
+ },
+ {
+  "id": "p48-delacruz",
+  "quando": "2026-11-28T00:05:00.000Z",
+  "video": "p48-delacruz/reel.mp4",
+  "capa": "p48-delacruz/capa.jpg",
+  "legenda": "Tecnicamente impecável, mas vive machucado. Vale arriscar no De la Cruz? Análise do @simonettianalises",
+  "fonte": "aLiVEaTuxl8",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "Flamengo, nome com polêmica e veredito sim ou não; mercado em aberto (Peñarol), não vence no fim de semana; Felipe não postou"
  }
 ]
