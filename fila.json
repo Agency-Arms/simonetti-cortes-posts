@@ -311,5 +311,17 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "Flamengo, nome com polêmica e veredito sim ou não; mercado em aberto (Peñarol), não vence no fim de semana; Felipe não postou"
+ },
+ {
+  "id": "p49-barbosa",
+  "quando": "2026-11-30T21:05:00.000Z",
+  "video": "p49-barbosa/reel.mp4",
+  "capa": "p49-barbosa/capa.jpg",
+  "legenda": "1,94 m, 25 anos e destaque do Bragantino. O Lucas Barbosa é a cara do Cruzeiro? Análise do @simonettianalises",
+  "fonte": "H9xb5FYDckc",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7.5,
+  "motivo": "mercado de 2027 em alta, Cruzeiro, nome que a galera já pede nos comentários (Lucas Barbosa no Galo) e veredito sim ou não; Felipe não postou"
  }
 ]
