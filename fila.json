@@ -323,5 +323,17 @@
   "fabrica": true,
   "nota": 7.5,
   "motivo": "mercado de 2027 em alta, Cruzeiro, nome que a galera já pede nos comentários (Lucas Barbosa no Galo) e veredito sim ou não; Felipe não postou"
+ },
+ {
+  "id": "p51-gestao",
+  "quando": "2026-12-02T00:05:00.000Z",
+  "video": "p51-gestao/reel.mp4",
+  "capa": "p51-gestao/capa.jpg",
+  "legenda": "Inter, Grêmio, Botafogo, Vasco e Corinthians embolados no fim. Falta de gestão derruba grande? Análise do @simonettianalises",
+  "fonte": "7cLUk89zKlk",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7.5,
+  "motivo": "fala do próprio Felipe na reta final do Brasileirão: grande mal gerido cai e pequeno bem gerido fica; cinco clubes grandes no mesmo corte, veredito de sim ou não; ângulo de gestão diferente do p19 (diretoria) e do post dele sobre a rodada do Grêmio"
  }
 ]
