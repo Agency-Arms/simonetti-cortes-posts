@@ -335,5 +335,17 @@
   "fabrica": true,
   "nota": 7.5,
   "motivo": "fala do próprio Felipe na reta final do Brasileirão: grande mal gerido cai e pequeno bem gerido fica; cinco clubes grandes no mesmo corte, veredito de sim ou não; ângulo de gestão diferente do p19 (diretoria) e do post dele sobre a rodada do Grêmio"
+ },
+ {
+  "id": "p52-fantasma",
+  "quando": "2026-12-02T21:05:00.000Z",
+  "video": "p52-fantasma/reel.mp4",
+  "capa": "p52-fantasma/capa.jpg",
+  "legenda": "O Jardim foi pro Flamengo e o Cruzeiro ganhou paz. Foi bom pro Cruzeiro? Análise do @simonettianalises",
+  "fonte": "M_gb2k7Mdr8",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "Jardim campeão no Flamengo, opinião contra a torcida com veredito claro e gancho forte ('sendo completamente frio'), Felipe falando, nada parecido no feed dele"
  }
 ]
