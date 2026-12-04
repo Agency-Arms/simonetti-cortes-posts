@@ -371,5 +371,29 @@
   "fabrica": true,
   "nota": 8,
   "motivo": "Gol do título do Palmeiras explicado com a ordem do Abel no intervalo (bola descoberta, alguém rompe), mostra o lance, assunto quente e entende sem contexto"
+ },
+ {
+  "id": "p56-dudu",
+  "quando": "2026-12-05T00:05:00.000Z",
+  "video": "p56-dudu/reel.mp4",
+  "capa": "p56-dudu/capa.jpg",
+  "legenda": "Dudu e Scarpa sem perfil vencedor? O Galo deve manter os dois em 2027? Análise do @simonettianalises",
+  "fonte": "q0WUWfc-qdg",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "coletiva do Pedro Daniel de ontem (assunto quente do Galo, video publicado hoje), opiniao com nome de jogador (Dudu, Scarpa, Alexander), gancho em pergunta e veredito fica ou sai; analise de perfil profissional, nao ataque pessoal; nada disso no feed dele"
+ },
+ {
+  "id": "p57-menin",
+  "quando": "2026-12-05T12:05:00.000Z",
+  "video": "p57-menin/reel.mp4",
+  "capa": "p57-menin/capa.jpg",
+  "legenda": "Botafogo gastou tudo e caiu. O dono rico tem que bancar o clube do próprio bolso? Análise do @simonettianalises",
+  "fonte": "q0WUWfc-qdg",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7.5,
+  "motivo": "pos-coletiva do Galo, discussao do aporte da SAF em alta nos comentarios; Galo e Botafogo do Textor rebaixado no mesmo corte, veredito sim ou nao que serve pra qualquer torcida de SAF; angulo diferente do p17 (folha) e do p51 (gestao)"
  }
 ]
