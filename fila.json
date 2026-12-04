@@ -347,5 +347,29 @@
   "fabrica": true,
   "nota": 8,
   "motivo": "Jardim campeão no Flamengo, opinião contra a torcida com veredito claro e gancho forte ('sendo completamente frio'), Felipe falando, nada parecido no feed dele"
+ },
+ {
+  "id": "p54-bolalonga",
+  "quando": "2026-12-04T15:05:00.000Z",
+  "video": "p54-bolalonga/reel.mp4",
+  "capa": "p54-bolalonga/capa.jpg",
+  "legenda": "O gol do título do Palmeiras começou numa bola longa. Feio ou inteligente? Análise do @simonettianalises",
+  "fonte": "w8qyKXpnftI",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "Palmeiras campeão da Libertadores no fim de semana, opinião contra o gosto do torcedor (bola longa x pé em pé) com o lance do gol do título, veredito de dois lados, nada disso no feed dele"
+ },
+ {
+  "id": "p55-rompe",
+  "quando": "2026-12-04T21:05:00.000Z",
+  "video": "p55-rompe/reel.mp4",
+  "capa": "p55-rompe/capa.jpg",
+  "legenda": "O Abel pediu no intervalo e virou o gol do título. Foi ensaiado ou improviso? Análise do @simonettianalises",
+  "fonte": "w8qyKXpnftI",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "Gol do título do Palmeiras explicado com a ordem do Abel no intervalo (bola descoberta, alguém rompe), mostra o lance, assunto quente e entende sem contexto"
  }
 ]
