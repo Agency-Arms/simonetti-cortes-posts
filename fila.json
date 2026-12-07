@@ -395,5 +395,17 @@
   "fabrica": true,
   "nota": 7.5,
   "motivo": "pos-coletiva do Galo, discussao do aporte da SAF em alta nos comentarios; Galo e Botafogo do Textor rebaixado no mesmo corte, veredito sim ou nao que serve pra qualquer torcida de SAF; angulo diferente do p17 (folha) e do p51 (gestao)"
+ },
+ {
+  "id": "p60-wallace",
+  "quando": "2026-12-07T21:05:00.000Z",
+  "video": "p60-wallace/reel.mp4",
+  "capa": "p60-wallace/capa.jpg",
+  "legenda": "O 2 a 0 da final nasceu na pressão do Sosa e num giro do Wallace. Falha ou mérito? Análise do @simonettianalises",
+  "fonte": "n1jTW51Fkmk",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "final da Copa do Brasil fresca, mostra o lance do 2 a 0 com erro individual de marcação (lance, não pessoa) e pressão do Sosa; o post dele de 06/12 é sobre o Marlon, ângulo diferente"
  }
 ]
