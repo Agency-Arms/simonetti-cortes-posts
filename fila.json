@@ -407,5 +407,29 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "final da Copa do Brasil fresca, mostra o lance do 2 a 0 com erro individual de marcação (lance, não pessoa) e pressão do Sosa; o post dele de 06/12 é sobre o Marlon, ângulo diferente"
+ },
+ {
+  "id": "p61-jardine",
+  "quando": "2026-12-08T12:05:00.000Z",
+  "video": "p61-jardine/reel.mp4",
+  "capa": "p61-jardine/capa.jpg",
+  "legenda": "Dizem que o jogo de posição do Jardine não dá certo no Flamengo. Concorda? Análise do @simonettianalises",
+  "fonte": "SrhrZq0jzps",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "Jardine perto do Flamengo é a notícia do dia (ESPN 07/12), comentário mais curtido do vídeo fala do 'fenômeno Jardine'; gancho rebate o que a torcida diz e pede veredito"
+ },
+ {
+  "id": "p62-lino",
+  "quando": "2026-12-08T15:05:00.000Z",
+  "video": "p62-lino/reel.mp4",
+  "capa": "p62-lino/capa.jpg",
+  "legenda": "Com o Jardine, o Lino volta pra beirada ou segue por dentro? Análise do @simonettianalises",
+  "fonte": "SrhrZq0jzps",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "mesmo assunto quente com nome forte: o receio do flamenguista de perder a melhor versão do Lino; pergunta de lado claro"
  }
 ]
