@@ -451,10 +451,11 @@
   "capa": "p66-lino/capa.jpg",
   "legenda": "Com o Papa, o Samuel Lino rende mais aberto na beirada ou por dentro? Análise do @simonettianalises",
   "fonte": "WmijixPRjM4",
-  "aprovado": true,
+  "aprovado": false,
   "fabrica": true,
   "nota": 7,
-  "motivo": "segundo comentário mais curtido do vídeo é o medo do Lino aberto; agora com o técnico anunciado, o motivo mudou em relação ao p62 (que não chegou a sair)"
+  "motivo": "segundo comentário mais curtido do vídeo é o medo do Lino aberto; agora com o técnico anunciado, o motivo mudou em relação ao p62 (que não chegou a sair)",
+  "vetado": "2026-12-15T02:37:34.000Z"
  },
  {
   "id": "p63-vitao",
