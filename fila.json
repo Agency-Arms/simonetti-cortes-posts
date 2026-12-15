@@ -455,5 +455,29 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "segundo comentário mais curtido do vídeo é o medo do Lino aberto; agora com o técnico anunciado, o motivo mudou em relação ao p62 (que não chegou a sair)"
+ },
+ {
+  "id": "p63-vitao",
+  "quando": "2026-12-15T21:05:00.000Z",
+  "video": "p63-vitao/reel.mp4",
+  "capa": "p63-vitao/capa.jpg",
+  "legenda": "Vender o Vitão por 20 milhões de euros agora ou segurar a promessa? O que você faria? Análise do @simonettianalises",
+  "fonte": "81BE6uKT9vk",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "opinião contra a torcida com nome de jogador; a venda do Vitão é o assunto dos comentários do vídeo de hoje e o gancho já é o veredito"
+ },
+ {
+  "id": "p64-pronto",
+  "quando": "2026-12-16T00:05:00.000Z",
+  "video": "p64-pronto/reel.mp4",
+  "capa": "p64-pronto/capa.jpg",
+  "legenda": "Pagar caro em quem já rendeu no Brasil ou apostar em promessa de fora? Qual sai mais barato? Análise do @simonettianalises",
+  "fonte": "81BE6uKT9vk",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "janela aberta, serve pra qualquer torcida (Carlos Vinícius, Marlon Freitas, Matheuzinho) e pede veredito de dois lados"
  }
 ]
