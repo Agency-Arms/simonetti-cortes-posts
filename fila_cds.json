@@ -1,0 +1,50 @@
+[
+ {
+  "id": "op02-cuello",
+  "quando": "2026-12-16T15:00:00.000Z",
+  "video": "cds/op02-cuello/reel.mp4",
+  "capa": "cds/op02-cuello/capa.jpg",
+  "legenda": "Chegou proposta de € 10 milhões pelo Cuello. Você vendia ou segurava? 👇",
+  "lote": "2026-12-15",
+  "fonte": "81BE6uKT9vk",
+  "rotulo": "D:L A:+ G:F R:P C:Y",
+  "aprovado": false,
+  "sugerido_collab": true
+ },
+ {
+  "id": "op01-gremio",
+  "quando": "2026-12-16T21:00:00.000Z",
+  "video": "cds/op01-gremio/reel.mp4",
+  "capa": "cds/op01-gremio/capa.jpg",
+  "legenda": "O Grêmio escapou do rebaixamento na última rodada e perdeu a final da Copa do Brasil. O Galo perdeu a final da Sul-Americana. Qual temporada foi pior? 👇",
+  "lote": "2026-12-15",
+  "fonte": "81BE6uKT9vk",
+  "rotulo": "D:C A:0 G:T R:P C:S",
+  "aprovado": false,
+  "sugerido_collab": false
+ },
+ {
+  "id": "op04-reformula",
+  "quando": "2026-12-17T15:00:00.000Z",
+  "video": "cds/op04-reformula/reel.mp4",
+  "capa": "cds/op04-reformula/capa.jpg",
+  "legenda": "Refazer 80% do elenco todo ano não funciona, e o Botafogo é a prova. Seu time precisa de 3 reforços certeiros ou de uma reformulação? 👇",
+  "lote": "2026-12-15",
+  "fonte": "81BE6uKT9vk",
+  "rotulo": "D:L A:0 G:T R:P C:S",
+  "aprovado": false,
+  "sugerido_collab": false
+ },
+ {
+  "id": "op03-horrivel",
+  "quando": "2026-12-17T21:00:00.000Z",
+  "video": "cds/op03-horrivel/reel.mp4",
+  "capa": "cds/op03-horrivel/capa.jpg",
+  "legenda": "Flamengo e Palmeiras ganharam tudo. Então o trabalho de todo o resto foi horrível? Ou a régua do torcedor tá exagerada? 👇",
+  "lote": "2026-12-15",
+  "fonte": "81BE6uKT9vk",
+  "rotulo": "D:C A:+ G:T R:P C:M",
+  "aprovado": false,
+  "sugerido_collab": false
+ }
+]
