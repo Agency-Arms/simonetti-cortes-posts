@@ -431,5 +431,29 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "mesmo assunto quente com nome forte: o receio do flamenguista de perder a melhor versão do Lino; pergunta de lado claro"
+ },
+ {
+  "id": "p67-posicao",
+  "quando": "2026-12-15T12:05:00.000Z",
+  "video": "p67-posicao/reel.mp4",
+  "capa": "p67-posicao/capa.jpg",
+  "legenda": "O Papa é mais radical no jogo de posição que o Filipe Luís. Dá certo no Flamengo? Análise do @simonettianalises",
+  "fonte": "WmijixPRjM4",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "técnico novo do Flamengo é o assunto do dia (vídeo mais visto e comentário mais curtido); gancho responde o que a rede social diz e pede veredito"
+ },
+ {
+  "id": "p66-lino",
+  "quando": "2026-12-15T15:05:00.000Z",
+  "video": "p66-lino/reel.mp4",
+  "capa": "p66-lino/capa.jpg",
+  "legenda": "Com o Papa, o Samuel Lino rende mais aberto na beirada ou por dentro? Análise do @simonettianalises",
+  "fonte": "WmijixPRjM4",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "segundo comentário mais curtido do vídeo é o medo do Lino aberto; agora com o técnico anunciado, o motivo mudou em relação ao p62 (que não chegou a sair)"
  }
 ]
