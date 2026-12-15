@@ -492,5 +492,29 @@
   "fabrica": true,
   "nota": 8,
   "motivo": "opinião contra a torcida com dois nomes do Palmeiras e lado claro; estava segurado só porque o feed do Felipe não abria, e o feed voltou sem nada disso"
+ },
+ {
+  "id": "p69-kaio",
+  "quando": "2026-12-16T15:05:00.000Z",
+  "video": "p69-kaio/reel.mp4",
+  "capa": "p69-kaio/capa.jpg",
+  "legenda": "Se chegarem 30 milhões de euros pelo Kaio Jorge, o Cruzeiro vende ou segura? Análise do @simonettianalises",
+  "fonte": "R9fLRVrIgto",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "clima de despedida do Kaio Jorge segue em aberto (O Tempo 07/12, sem proposta oficial); nome forte do Cruzeiro e veredito de dois lados; estava segurado só pelo feed"
+ },
+ {
+  "id": "p70-ponta",
+  "quando": "2026-12-16T21:05:00.000Z",
+  "video": "p70-ponta/reel.mp4",
+  "capa": "p70-ponta/capa.jpg",
+  "legenda": "O ponta perde o drible e sai o gol. A culpa é dele ou sem arriscar ninguém decide jogo? Análise do @simonettianalises",
+  "fonte": "R9fLRVrIgto",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "opinião contra a torcida que serve pra qualquer clube, com caso concreto do Wesley no gol do Flamengo; não vence; estava segurado só pelo feed"
  }
 ]
