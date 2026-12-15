@@ -28,6 +28,13 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
         run: node publicar.mjs run
+      - name: Publicar @cortesdosimonetti (só o aprovado no Telegram)
+        if: always()
+        env:
+          PERFIL: cds
+          IG_USER_ID: ${{ secrets.CDS_IG_USER_ID }}
+          PAGE_TOKEN: ${{ secrets.CDS_PAGE_TOKEN }}
+        run: if [ -f fila_cds.json ] && [ -n "$PAGE_TOKEN" ]; then node publicar.mjs run; else echo "cds - nada"; fi
       - name: Responder comentarios com a palavra
         if: always()
         env:
@@ -37,10 +44,11 @@ jobs:
       - name: Registrar o que saiu
         if: always()
         run: |
-          if [ -n "$(git status --porcelain publicados.json log.txt respondidos.json fila.json)" ]; then
+          if [ -n "$(git status --porcelain publicados.json log.txt respondidos.json fila.json fila_cds.json publicados_cds.json log_cds.txt)" ]; then
             git config user.name "publicador-simonetti-cortes"
             git config user.email "matheus@emploia.com.br"
             git add publicados.json log.txt fila.json
+            for f in fila_cds.json publicados_cds.json log_cds.txt; do [ -f $f ] && git add $f; done
             [ -f respondidos.json ] && git add respondidos.json
             git commit -m "publicados: $(date -u +%Y-%m-%dT%H:%MZ)"
             for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done

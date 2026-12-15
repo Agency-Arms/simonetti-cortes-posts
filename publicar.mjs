@@ -13,12 +13,15 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const RAIZ = dirname(fileURLToPath(import.meta.url));
-const FILA = join(RAIZ, "fila.json");
+// PERFIL=cds: @cortesdosimonetti (fila, registro e log próprios; credenciais vêm de IG_USER_ID/PAGE_TOKEN do passo)
+const CDS = process.env.PERFIL === "cds";
+const SUF = CDS ? "_cds" : "";
+const FILA = join(RAIZ, `fila${SUF}.json`);
 // No servidor do CRM o repositório é só leitura: o registro vive em ESTADO_DIR (fora do git) e soma o histórico do repo.
 const ESTADO = process.env.ESTADO_DIR || "";
-const FEITOS = ESTADO ? join(ESTADO, "publicados.json") : join(RAIZ, "publicados.json");
-const HIST = ESTADO ? join(RAIZ, "publicados.json") : "";
-const LOG = ESTADO ? join(ESTADO, "log.txt") : join(RAIZ, "log.txt");
+const FEITOS = ESTADO ? join(ESTADO, `publicados${SUF}.json`) : join(RAIZ, `publicados${SUF}.json`);
+const HIST = ESTADO ? join(RAIZ, `publicados${SUF}.json`) : "";
+const LOG = ESTADO ? join(ESTADO, `log${SUF}.txt`) : join(RAIZ, `log${SUF}.txt`);
 const API = "https://graph.facebook.com/v25.0";
 const JANELA_MIN = 90; // item vencido há mais de 45 min não sai sozinho · cron parado não vira rajada
 // Ritmo (decisão do Matheus 06/10): até 10 posts de feed/dia com ~1h entre eles e até 6 stories/dia com 30 min. A suspensão de 06/10 foi por 11 stories em 7 min. Nunca rajada.
@@ -29,7 +32,7 @@ const INTERVALO_STORY_MIN = 30; // mínimo entre stories
 const TETO_FEED_24H = Number(process.env.TETO_FEED_24H || 6); // feed nas últimas 24h
 const TETO_STORIES_24H = Number(process.env.TETO_STORIES_24H || 6); // stories no ar (últimas 24h)
 
-const arquivoLocal = "C:/Users/Mathe/.claude/secrets/ig-simonetti-cortes.env";
+const arquivoLocal = CDS ? "C:/Users/Mathe/.claude/secrets/ig-cortesdosimonetti.env" : "C:/Users/Mathe/.claude/secrets/ig-simonetti-cortes.env";
 const local = existsSync(arquivoLocal) ? Object.fromEntries(readFileSync(arquivoLocal, "utf8").split(/\r?\n/).filter((l) => /^\w+=/.test(l)).map((l) => [l.slice(0, l.indexOf("=")), l.slice(l.indexOf("=") + 1).trim()])) : {};
 const env = (k) => process.env[k] || local[k] || "";
 const MIDIA = (env("MIDIA_FABRICA_URL") || "https://agency-arms.github.io/simonetti-cortes-midia").replace(/\/$/, "");
@@ -80,7 +83,8 @@ async function publicarIG(item) {
   if (m.tipo === "story") {
     criacao = (await g(`/${IG}/media`, { media_type: "STORIES", ...(m.video ? { video_url: m.video } : { image_url: m.fotos[0] }) }, "POST")).id;
   } else if (m.tipo === "reel") {
-    criacao = (await g(`/${IG}/media`, { media_type: "REELS", video_url: m.video, caption: m.legenda, share_to_feed: "true", ...(m.capa ? { cover_url: m.capa } : {}) }, "POST")).id;
+    // collab: convite pro perfil oficial, só quando o Matheus apertou "Collab" no Telegram (item.collab)
+    criacao = (await g(`/${IG}/media`, { media_type: "REELS", video_url: m.video, caption: m.legenda, share_to_feed: "true", ...(m.capa ? { cover_url: m.capa } : {}), ...(item.collab?.length ? { collaborators: JSON.stringify(item.collab) } : {}) }, "POST")).id;
   } else if (m.tipo === "carrossel") {
     if (m.fotos.length > 10) throw new Error("carrossel com mais de 10 imagens");
     const filhos = [];
