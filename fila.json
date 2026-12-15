@@ -480,5 +480,17 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "janela aberta, serve pra qualquer torcida (Carlos Vinícius, Marlon Freitas, Matheuzinho) e pede veredito de dois lados"
+ },
+ {
+  "id": "p68-sosa",
+  "quando": "2026-12-16T12:05:00.000Z",
+  "video": "p68-sosa/reel.mp4",
+  "capa": "p68-sosa/capa.jpg",
+  "legenda": "O Sosa é mais completo, mas o Vitor Roque custou caro. Quem é titular do Palmeiras em 2027? Análise do @simonettianalises",
+  "fonte": "HZQpETmnV8A",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "opinião contra a torcida com dois nomes do Palmeiras e lado claro; estava segurado só porque o feed do Felipe não abria, e o feed voltou sem nada disso"
  }
 ]
