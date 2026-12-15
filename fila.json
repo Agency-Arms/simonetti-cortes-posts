@@ -516,5 +516,17 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "opinião contra a torcida que serve pra qualquer clube, com caso concreto do Wesley no gol do Flamengo; não vence; estava segurado só pelo feed"
+ },
+ {
+  "id": "p71-hulk",
+  "quando": "2026-12-17T00:05:00.000Z",
+  "video": "p71-hulk/reel.mp4",
+  "capa": "p71-hulk/capa.jpg",
+  "legenda": "Nem colabora, nem é letal: o Hulk caiu no pior grupo do Brasileirão. Os números são justos com ele? Análise do @simonettianalises",
+  "fonte": "R88_rk5tf5s",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7.5,
+  "motivo": "nome gigante, expressão forte (nem nem do futebol) e número que puxa discussão; balanço da temporada, não vence; estava adiado só pelo feed"
  }
 ]
