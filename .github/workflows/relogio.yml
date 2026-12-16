@@ -29,11 +29,10 @@ jobs:
           fim=$(( $(date +%s) + 350*60 ))
           while true; do
             agora=$(date +%s); prox=""
-            # + 11h30 e 17h30 de Brasília (14:30 e 20:30 UTC): lê os botões do @cortesdosimonetti antes dos horários de 12h e 18h
-            for d in 0 1; do for hm in 12:05 12:20 12:40 14:30 15:05 15:20 15:40 20:30 21:05 21:20 21:40 0:05 0:20 0:40; do
-              t=$(date -u -d "$(date -u -d "@$agora" +%F) +$d day $hm" +%s)
+            for d in 0 1; do for h in 12 15 21 0; do for m in 5 20 40; do
+              t=$(date -u -d "$(date -u -d "@$agora" +%F) +$d day $h:$m" +%s)
               [ $t -gt $agora ] && { [ -z "$prox" ] || [ $t -lt $prox ]; } && prox=$t
-            done; done
+            done; done; done
             [ $prox -ge $fim ] && break
             echo "dorme até $(date -u -d "@$prox" +%H:%M) UTC"; sleep $(( prox - agora ))
             gh workflow run publicar.yml --ref main || echo "falhou o disparo $(date -u +%H:%M)"
