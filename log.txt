@@ -42,3 +42,4 @@
 2026-12-16T00:06:15.037Z ERRO p64-pronto (tentativa 1/3) container 17941377876224354 ERROR
 2026-12-16T00:21:43.153Z OK p64-pronto https://www.instagram.com/reel/Dg_Tal_zGOi/
 2026-12-16T12:06:59.537Z OK p68-sosa https://www.instagram.com/reel/DhAkIIZCI9M/
+2026-12-16T15:07:10.797Z OK p69-kaio https://www.instagram.com/reel/DhA4wDgquJO/
