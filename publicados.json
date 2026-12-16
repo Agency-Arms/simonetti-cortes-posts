@@ -287,9 +287,10 @@
     "link": "https://www.instagram.com/reel/Dg-9Mn2A5Mn/"
   },
   "p64-pronto": {
-    "status": "erro",
-    "em": "2026-12-16T00:06:15.037Z",
-    "tentativas": 1,
-    "erro": "container 17941377876224354 ERROR"
+    "status": "ok",
+    "em": "2026-12-16T00:21:43.153Z",
+    "tentativas": 2,
+    "mediaId": "17972511054208034",
+    "link": "https://www.instagram.com/reel/Dg_Tal_zGOi/"
   }
 }
