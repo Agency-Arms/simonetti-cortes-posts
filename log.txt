@@ -39,3 +39,4 @@
 2026-12-08T15:08:05.831Z OK p62-lino https://www.instagram.com/reel/DgsSdcui7n-/
 2026-12-15T12:07:54.541Z OK p67-posicao https://www.instagram.com/reel/Dg9_ZHphAsX/
 2026-12-15T21:07:45.862Z OK p63-vitao https://www.instagram.com/reel/Dg-9Mn2A5Mn/
+2026-12-16T00:06:15.037Z ERRO p64-pronto (tentativa 1/3) container 17941377876224354 ERROR

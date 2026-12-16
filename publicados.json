@@ -285,5 +285,11 @@
     "tentativas": 1,
     "mediaId": "17886227160630790",
     "link": "https://www.instagram.com/reel/Dg-9Mn2A5Mn/"
+  },
+  "p64-pronto": {
+    "status": "erro",
+    "em": "2026-12-16T00:06:15.037Z",
+    "tentativas": 1,
+    "erro": "container 17941377876224354 ERROR"
   }
 }
