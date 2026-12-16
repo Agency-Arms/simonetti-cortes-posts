@@ -528,5 +528,29 @@
   "fabrica": true,
   "nota": 7.5,
   "motivo": "nome gigante, expressão forte (nem nem do futebol) e número que puxa discussão; balanço da temporada, não vence; estava adiado só pelo feed"
+ },
+ {
+  "id": "p72-danilo",
+  "quando": "2026-12-17T12:05:00.000Z",
+  "video": "p72-danilo/reel.mp4",
+  "capa": "p72-danilo/capa.jpg",
+  "legenda": "15 milhões de euros mais o Rômulo. O Botafogo rebaixado deve aceitar pelo Danilo? Análise do @simonettianalises",
+  "fonte": "EzZ7YtX6hGc",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "negociação do Danilo é a notícia da semana (Palmeiras e Botafogo), o gancho já é a tese e pede veredito; o Felipe não cortou no Instagram"
+ },
+ {
+  "id": "p73-vitinho",
+  "quando": "2026-12-17T15:05:00.000Z",
+  "video": "p73-vitinho/reel.mp4",
+  "capa": "p73-vitinho/capa.jpg",
+  "legenda": "Só 2 laterais direitos de primeira prateleira no Brasil. Pagar 10 milhões de euros no Vitinho vale? Análise do @simonettianalises",
+  "fonte": "EzZ7YtX6hGc",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "pergunta aberta (quem é lateral de primeira prateleira?) com clubes grandes citados, Vitinho no mercado agora e lado claro na resposta"
  }
 ]
