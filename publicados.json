@@ -320,5 +320,11 @@
     "tentativas": 1,
     "mediaId": "18653928421015709",
     "link": "https://www.instagram.com/reel/DhB2m4BuW12/"
+  },
+  "p72-danilo": {
+    "status": "erro",
+    "em": "2026-12-17T12:06:20.872Z",
+    "tentativas": 1,
+    "erro": "container 17941641984224354 ERROR"
   }
 }
