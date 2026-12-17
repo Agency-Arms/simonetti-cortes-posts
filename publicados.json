@@ -322,9 +322,10 @@
     "link": "https://www.instagram.com/reel/DhB2m4BuW12/"
   },
   "p72-danilo": {
-    "status": "erro",
-    "em": "2026-12-17T12:06:20.872Z",
-    "tentativas": 1,
-    "erro": "container 17941641984224354 ERROR"
+    "status": "ok",
+    "em": "2026-12-17T12:21:49.816Z",
+    "tentativas": 2,
+    "mediaId": "18135296885503792",
+    "link": "https://www.instagram.com/reel/DhDKnPbOyJk/"
   }
 }
