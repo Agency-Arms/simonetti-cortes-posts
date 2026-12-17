@@ -47,3 +47,4 @@
 2026-12-17T00:07:45.439Z OK p71-hulk https://www.instagram.com/reel/DhB2m4BuW12/
 2026-12-17T12:06:20.873Z ERRO p72-danilo (tentativa 1/3) container 17941641984224354 ERROR
 2026-12-17T12:21:49.817Z OK p72-danilo https://www.instagram.com/reel/DhDKnPbOyJk/
+2026-12-17T15:06:58.525Z OK p73-vitinho https://www.instagram.com/reel/DhDdfoWun5E/
