@@ -552,5 +552,29 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "pergunta aberta (quem é lateral de primeira prateleira?) com clubes grandes citados, Vitinho no mercado agora e lado claro na resposta"
+ },
+ {
+  "id": "p74-salario",
+  "quando": "2026-12-17T21:05:00.000Z",
+  "video": "p74-salario/reel.mp4",
+  "capa": "p74-salario/capa.jpg",
+  "legenda": "Clube com salário atrasado vai começar o Brasileirão de 2028 com 3 pontos a menos. Justo ou exagero? Análise do @simonettianalises",
+  "fonte": "hwvhDcvLRFU",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8.5,
+  "motivo": "vídeo dele mais visto da semana (173 mil), fair play financeiro é o que a galera mais comenta, regra conferida na imprensa, cita Corinthians e pede veredito"
+ },
+ {
+  "id": "p75-estrangeiro",
+  "quando": "2026-12-18T00:05:00.000Z",
+  "video": "p75-estrangeiro/reel.mp4",
+  "capa": "p75-estrangeiro/capa.jpg",
+  "legenda": "Só 13,8% dos minutos no Brasil são de sub-23. A culpa é mesmo dos estrangeiros? Análise do @simonettianalises",
+  "fonte": "hwvhDcvLRFU",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "limite de estrangeiros cai de 9 pra 8 em 2027, comentário mais curtido do vídeo é sobre isso, e a opinião dele contraria o senso comum"
  }
 ]
