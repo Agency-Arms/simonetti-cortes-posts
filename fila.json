@@ -576,5 +576,29 @@
   "fabrica": true,
   "nota": 8,
   "motivo": "limite de estrangeiros cai de 9 pra 8 em 2027, comentário mais curtido do vídeo é sobre isso, e a opinião dele contraria o senso comum"
+ },
+ {
+  "id": "p76-veiga",
+  "quando": "2026-12-18T12:05:00.000Z",
+  "video": "p76-veiga/reel.mp4",
+  "capa": "p76-veiga/capa.jpg",
+  "legenda": "O Veiga volta ao Palmeiras em 2027. Ainda tem nível pra ser titular? Análise do @simonettianalises",
+  "fonte": "lUn2qgtDyZ8",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "volta do Veiga ao Palmeiras em 2027 é notícia, e ele diz que o Veiga está um degrau abaixo de Flamengo, Palmeiras e Cruzeiro: veredito claro"
+ },
+ {
+  "id": "p77-scarpa",
+  "quando": "2026-12-18T15:05:00.000Z",
+  "video": "p77-scarpa/reel.mp4",
+  "capa": "p77-scarpa/capa.jpg",
+  "legenda": "Muita gente contrata o Scarpa achando que é um 10. Ele é ponta ou meia? Análise do @simonettianalises",
+  "fonte": "lUn2qgtDyZ8",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7.5,
+  "motivo": "opinião contra a torcida logo na primeira frase, nome conhecido do Galo e pergunta de dois lados; ângulo de posição, diferente do p56"
  }
 ]
