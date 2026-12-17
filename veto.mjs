@@ -1,7 +1,8 @@
 // Veto pelo Telegram: quem aperta "Tirar da fila" na prévia tira o corte antes de ele sair (aprovado vira false).
 // Roda a cada rodada do publicar, antes de publicar. Sem TELEGRAM_TOKEN, não faz nada.
-// Também lê os botões do @cortesdosimonetti (fila_cds.json), que é o contrário: só sai o que o Matheus APROVAR.
-//   cds:s:<id> aprova · cds:c:<id> aprova com convite de collab pro @simonettianalises · cds:n:<id> recusa
+// Também lê os botões do @cortesdosimonetti (fila_cds.json). Desde 17/12/2026 igual à fábrica: o corte entra aprovado
+// e sai sozinho, a não ser que o Matheus toque em Tirar.
+//   cds:n:<id> tira da fila · cds:c:<id> mantém e manda convite de collab pro @simonettianalises · cds:s:<id> volta pra fila
 // Este é o único leitor do bot: dois robôs lendo o mesmo bot disputam os cliques.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 
@@ -39,7 +40,7 @@ for (const u of up) {
     let resposta;
     if (!item) resposta = "Não achei esse corte na fila do @cortesdosimonetti.";
     else if (pubCds[cid]?.status === "ok") resposta = "Esse já saiu no Instagram.";
-    else if (acao === "n") { Object.assign(item, { aprovado: false, recusado: new Date().toISOString() }); delete item.collab; resposta = "❌ Recusado. Não vai sair."; }
+    else if (acao === "n") { Object.assign(item, { aprovado: false, recusado: new Date().toISOString() }); delete item.collab; resposta = "❌ Tirado da fila. Não vai sair."; }
     else {
       Object.assign(item, { aprovado: true, aprovado_em: new Date().toISOString(), quando: proximoSlot(item) });
       delete item.recusado;
