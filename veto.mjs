@@ -17,9 +17,9 @@ const publicados = JSON.parse(readFileSync("publicados.json", "utf8"));
 const ler = (f, pad) => (existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : pad);
 const filaCds = ler("fila_cds.json", []), pubCds = ler("publicados_cds.json", {});
 let mudouCds = false;
-const SLOTS_UTC = [15, 21]; // 12h e 18h de Brasília (horários em que o relógio acorda o publicar)
+const SLOTS_UTC = [0, 12, 15, 21]; // 21h, 9h, 12h e 18h de Brasília (horários em que o relógio acorda o publicar)
 function proximoSlot(item) {
-  // se o horário sugerido ainda está 20 min à frente e livre, mantém; senão, o próximo 12h/18h livre
+  // se o horário sugerido ainda está 20 min à frente e livre, mantém; senão, o próximo 9h/12h/18h/21h livre
   const ocupados = new Set(filaCds.filter((x) => x !== item && x.aprovado && !pubCds[x.id]).map((x) => x.quando));
   const ok = (t) => t > Date.now() + 20 * 60000 && !ocupados.has(new Date(t).toISOString());
   if (ok(Date.parse(item.quando))) return item.quando;
