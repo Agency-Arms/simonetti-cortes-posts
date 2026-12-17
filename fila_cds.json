@@ -1,50 +1,54 @@
 [
  {
   "id": "op02-cuello",
-  "quando": "2026-12-16T15:00:00.000Z",
+  "quando": "2026-12-17T21:00:00.000Z",
   "video": "cds/op02-cuello/reel.mp4",
   "capa": "cds/op02-cuello/capa.jpg",
   "legenda": "Chegou proposta de € 10 milhões pelo Cuello. Você vendia ou segurava? 👇",
   "lote": "2026-12-15",
   "fonte": "81BE6uKT9vk",
   "rotulo": "D:L A:+ G:F R:P C:Y",
-  "aprovado": false,
-  "sugerido_collab": true
+  "aprovado": true,
+  "sugerido_collab": true,
+  "aprovado_em": "2026-12-17T16:44:30.000Z"
  },
  {
   "id": "op01-gremio",
-  "quando": "2026-12-16T21:00:00.000Z",
+  "quando": "2026-12-18T15:00:00.000Z",
   "video": "cds/op01-gremio/reel.mp4",
   "capa": "cds/op01-gremio/capa.jpg",
   "legenda": "O Grêmio escapou do rebaixamento na última rodada e perdeu a final da Copa do Brasil. O Galo perdeu a final da Sul-Americana. Qual temporada foi pior? 👇",
   "lote": "2026-12-15",
   "fonte": "81BE6uKT9vk",
   "rotulo": "D:C A:0 G:T R:P C:S",
-  "aprovado": false,
-  "sugerido_collab": false
+  "aprovado": true,
+  "sugerido_collab": false,
+  "aprovado_em": "2026-12-17T16:44:30.000Z"
  },
  {
   "id": "op05-papa",
-  "quando": "2026-12-17T15:00:00.000Z",
+  "quando": "2026-12-18T21:00:00.000Z",
   "video": "cds/op05-papa/reel.mp4",
   "capa": "cds/op05-papa/capa.jpg",
   "legenda": "O Papa é dos técnicos mais posicionais que já passaram pelo Brasil. O Flamengo vai sofrer no começo ou vai dar liga? 👇",
   "lote": "2026-12-15",
   "fonte": "WmijixPRjM4",
   "rotulo": "D:L A:0 G:T R:P C:S",
-  "aprovado": false,
-  "sugerido_collab": false
+  "aprovado": true,
+  "sugerido_collab": false,
+  "aprovado_em": "2026-12-17T16:44:30.000Z"
  },
  {
   "id": "op06-rene",
-  "quando": "2026-12-17T21:00:00.000Z",
+  "quando": "2026-12-19T15:00:00.000Z",
   "video": "cds/op06-rene/reel.mp4",
   "capa": "cds/op06-rene/capa.jpg",
   "legenda": "O Vitória quer € 10 milhões pelo René. Vale tudo isso? E é o atacante que o Cruzeiro precisa? 👇",
   "lote": "2026-12-15",
   "fonte": "R9fLRVrIgto",
   "rotulo": "D:C A:+ G:T R:P C:M",
-  "aprovado": false,
-  "sugerido_collab": false
+  "aprovado": true,
+  "sugerido_collab": false,
+  "aprovado_em": "2026-12-17T16:44:30.000Z"
  }
 ]
