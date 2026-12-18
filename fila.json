@@ -600,5 +600,14 @@
   "fabrica": true,
   "nota": 7.5,
   "motivo": "opinião contra a torcida logo na primeira frase, nome conhecido do Galo e pergunta de dois lados; ângulo de posição, diferente do p56"
+ },
+ {
+  "id": "m01-romulo",
+  "quando": "2026-12-18T21:29:44.187Z",
+  "video": "m01-romulo/reel.mp4",
+  "capa": "m01-romulo/capa.jpg",
+  "legenda": "12 gols e 12 assistências na Série B. O Rômulo tá pronto pra um clube grande? Análise do @simonettianalises",
+  "aprovado": true,
+  "manual": true
  }
 ]
