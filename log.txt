@@ -52,3 +52,4 @@
 2026-12-18T00:06:50.453Z OK p75-estrangeiro https://www.instagram.com/reel/DhEbS92glt-/
 2026-12-18T12:08:05.991Z OK p76-veiga https://www.instagram.com/reel/DhFt0PaN2mp/
 2026-12-18T15:07:15.699Z OK p77-scarpa https://www.instagram.com/reel/DhGCV5wI7Wv/
+2026-12-18T21:34:38.675Z OK m01-romulo https://www.instagram.com/reel/DhGuq4KBHad/
