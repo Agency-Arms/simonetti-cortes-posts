@@ -50,3 +50,4 @@
 2026-12-17T15:06:58.525Z OK p73-vitinho https://www.instagram.com/reel/DhDdfoWun5E/
 2026-12-17T21:06:53.790Z OK p74-salario https://www.instagram.com/reel/DhEGsxWubuv/
 2026-12-18T00:06:50.453Z OK p75-estrangeiro https://www.instagram.com/reel/DhEbS92glt-/
+2026-12-18T12:08:05.991Z OK p76-veiga https://www.instagram.com/reel/DhFt0PaN2mp/
