@@ -609,5 +609,29 @@
   "legenda": "12 gols e 12 assistências na Série B. O Rômulo tá pronto pra um clube grande? Análise do @simonettianalises",
   "aprovado": true,
   "manual": true
+ },
+ {
+  "id": "p78-dorival",
+  "quando": "2026-12-19T21:05:00.000Z",
+  "video": "p78-dorival/reel.mp4",
+  "capa": "p78-dorival/capa.jpg",
+  "legenda": "O Ancelotti ganhou prazo até a Copa América de 2028. O trabalho dele parece o do Dorival? Análise do @simonettianalises",
+  "fonte": "BCGYQFENeFw",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8.5,
+  "motivo": "notícia de hoje (prazo até a Copa América de 2028) e comparação forte com nome conhecido logo na primeira frase; ângulo diferente do p31 (Guardiola) e do p24 (convocação)"
+ },
+ {
+  "id": "p79-fardo",
+  "quando": "2026-12-20T00:05:00.000Z",
+  "video": "p79-fardo/reel.mp4",
+  "capa": "p79-fardo/capa.jpg",
+  "legenda": "O meio do Brasil é mesmo pior que o da Noruega? O problema da Seleção é mental ou tático? Análise do @simonettianalises",
+  "fonte": "BCGYQFENeFw",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "opinião com lado claro (a cabeça pesa mais que a tática), comparação com a Noruega que eliminou o Brasil, serve pra qualquer torcida"
  }
 ]
