@@ -645,5 +645,17 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "os dois lados da regra dos 9 pontos com Flamengo no centro; pergunta de lado claro; ângulo diferente do p74 (salário atrasado)"
+ },
+ {
+  "id": "p80-corrida",
+  "quando": "2026-12-23T00:05:00.000Z",
+  "video": "p80-corrida/reel.mp4",
+  "capa": "p80-corrida/capa.jpg",
+  "legenda": "Quem pedir recuperação judicial a partir de 2028 perde 9 pontos. O Corinthians tem que correr e pedir já? Análise do @simonettianalises",
+  "fonte": "0ovXEfvKXko",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "regra nova da CBF (18/12) ainda quente; o radar mostra a torcida comentando a conta do rebaixamento do Corinthians; clube grande e veredito claro"
  }
 ]
