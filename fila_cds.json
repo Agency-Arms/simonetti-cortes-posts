@@ -50,5 +50,53 @@
   "aprovado": true,
   "sugerido_collab": false,
   "aprovado_em": "2026-12-17T16:44:30.000Z"
+ },
+ {
+  "id": "op08-romulo",
+  "quando": "2026-12-23T12:00:00.000Z",
+  "video": "cds/op08-romulo/reel.mp4",
+  "capa": "cds/op08-romulo/capa.jpg",
+  "legenda": "Rômulo fez 12 gols e deu 12 assistências na Série B. Ele seria titular no seu time? 👇",
+  "lote": "2026-12-22",
+  "fonte": "EzZ7YtX6hGc",
+  "rotulo": "D:C A:+ G:T R:P C:T",
+  "aprovado": true,
+  "sugerido_collab": true
+ },
+ {
+  "id": "op09-volante",
+  "quando": "2026-12-23T15:00:00.000Z",
+  "video": "cds/op09-volante/reel.mp4",
+  "capa": "cds/op09-volante/capa.jpg",
+  "legenda": "Danilo, Bontempo, Bidon, Andrey ou André. Quem é o volante da sua Seleção? 👇",
+  "lote": "2026-12-22",
+  "fonte": "BCGYQFENeFw",
+  "rotulo": "D:C A:0 G:T R:P C:S",
+  "aprovado": true,
+  "sugerido_collab": false
+ },
+ {
+  "id": "op07-josue",
+  "quando": "2026-12-23T21:00:00.000Z",
+  "video": "cds/op07-josue/reel.mp4",
+  "capa": "cds/op07-josue/capa.jpg",
+  "legenda": "Josué, 36 anos, do Coritiba. Você contrataria pro seu time? 👇",
+  "lote": "2026-12-22",
+  "fonte": "lUn2qgtDyZ8",
+  "rotulo": "D:L A:0 G:T R:P C:Y",
+  "aprovado": true,
+  "sugerido_collab": false
+ },
+ {
+  "id": "op10-injusto",
+  "quando": "2026-12-24T00:00:00.000Z",
+  "video": "cds/op10-injusto/reel.mp4",
+  "capa": "cds/op10-injusto/capa.jpg",
+  "legenda": "Clube que gasta o que não tem devia perder ponto? 👇",
+  "lote": "2026-12-22",
+  "fonte": "0ovXEfvKXko",
+  "rotulo": "D:C A:+ G:T R:P C:M",
+  "aprovado": true,
+  "sugerido_collab": false
  }
 ]
