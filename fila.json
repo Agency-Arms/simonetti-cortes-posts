@@ -657,5 +657,29 @@
   "fabrica": true,
   "nota": 8,
   "motivo": "regra nova da CBF (18/12) ainda quente; o radar mostra a torcida comentando a conta do rebaixamento do Corinthians; clube grande e veredito claro"
+ },
+ {
+  "id": "p82-matamata",
+  "quando": "2026-12-25T12:05:00.000Z",
+  "video": "p82-matamata/reel.mp4",
+  "capa": "p82-matamata/capa.jpg",
+  "legenda": "O Flamengo de 2019 abriu 27 pontos do São Paulo e no mata-mata podia perder a taça. Justo? Análise do @simonettianalises",
+  "fonte": "i_WbDFTBuyY",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "assunto do vídeo de hoje, o mais comentado do radar; Flamengo, número concreto e veredito fácil"
+ },
+ {
+  "id": "p83-agosto",
+  "quando": "2026-12-25T15:05:00.000Z",
+  "video": "p83-agosto/reel.mp4",
+  "capa": "p83-agosto/capa.jpg",
+  "legenda": "E se o Brasileirão começasse em agosto e terminasse em junho, como na Europa? Você mudaria? Análise do @simonettianalises",
+  "fonte": "i_WbDFTBuyY",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7,
+  "motivo": "proposta que serve pra qualquer torcedor, com o Brasileirão de 2027 começando em janeiro"
  }
 ]
