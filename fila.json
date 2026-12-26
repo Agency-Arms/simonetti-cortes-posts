@@ -681,5 +681,29 @@
   "fabrica": true,
   "nota": 7,
   "motivo": "proposta que serve pra qualquer torcedor, com o Brasileirão de 2027 começando em janeiro"
+ },
+ {
+  "id": "p84-maia",
+  "quando": "2026-12-27T00:05:00.000Z",
+  "video": "p84-maia/reel.mp4",
+  "capa": "p84-maia/capa.jpg",
+  "legenda": "Fim de contrato, 29 anos e salário de R$ 700 mil. Seu time apostaria no Thiago Maia? Análise do @simonettianalises",
+  "fonte": "n20f63mlmnY",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 8,
+  "motivo": "janela aberta, vídeo mais visto da semana no canal dele e o Thiago Maia é dos nomes mais comentados; opinião contra a torcida"
+ },
+ {
+  "id": "p85-tchetche",
+  "quando": "2026-12-27T12:05:00.000Z",
+  "video": "p85-tchetche/reel.mp4",
+  "capa": "p85-tchetche/capa.jpg",
+  "legenda": "Foi campeão em vários clubes e fica livre do Vasco. Você contrataria o Tchê Tchê? Análise do @simonettianalises",
+  "fonte": "n20f63mlmnY",
+  "aprovado": true,
+  "fabrica": true,
+  "nota": 7.5,
+  "motivo": "janela aberta, nome que divide torcida e fica livre no mercado; avalia a carreira, com veredito fácil"
  }
 ]
