@@ -411,5 +411,11 @@
     "tentativas": 1,
     "mediaId": "18114602638903552",
     "link": "https://www.instagram.com/reel/DhYD3sVPeLz/"
+  },
+  "p84-maia": {
+    "status": "erro",
+    "em": "2026-12-27T00:06:35.951Z",
+    "tentativas": 1,
+    "erro": "container 17943533925224354 ERROR"
   }
 }
