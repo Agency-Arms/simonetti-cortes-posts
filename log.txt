@@ -60,3 +60,4 @@
 2026-12-25T12:06:57.305Z OK p82-matamata https://www.instagram.com/reel/DhXvRB9MA9Q/
 2026-12-25T15:06:55.585Z OK p83-agosto https://www.instagram.com/reel/DhYD3sVPeLz/
 2026-12-27T00:06:35.951Z ERRO p84-maia (tentativa 1/3) container 17943533925224354 ERROR
+2026-12-27T00:14:06.708Z OK p84-maia https://www.instagram.com/reel/DhbnSD0B5Ol/
